@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">AutoTag</string>
+
+    <!-- Navigation -->
+    <string name="nav_library">Biblioteca</string>
+    <string name="nav_organize">Organizar</string>
+    <string name="nav_discover">Buscador</string>
+    <string name="nav_player">Reproductor</string>
+    <string name="player_title">Reproductor</string>
+
+    <!-- Library Screen -->
+    <string name="library_title">Mi Música</string>
+    <string name="library_search_hint">Buscar por canción, artista o álbum…</string>
+    <string name="action_pick_folder">Elegir carpeta</string>
+    <string name="action_add_files">Agregar archivos</string>
+    <string name="action_rescan">Re-escanear</string>
+    <string name="action_batch_autotag">Auto-etiquetar</string>
+    <string name="action_select_all">Todo</string>
+    <string name="action_clear_selection">Cancelar</string>
+
+    <!-- Filters -->
+    <string name="filter_all">Todas</string>
+    <string name="filter_no_cover">Sin portada</string>
+    <string name="filter_no_lyrics">Sin letra</string>
+    <string name="filter_incomplete">Incompletas</string>
+    <string name="filter_complete">Completas</string>
+
+    <!-- Empty State -->
+    <string name="empty_library_title">Tu colección lista para brillar</string>
+    <string name="empty_library_subtitle">Conecta tu carpeta de música local o selecciona canciones para buscar carátulas, letras sincronizadas y metadatos reales al instante.</string>
+
+    <!-- Tag Editor -->
+    <string name="editor_title">Editar metadatos</string>
+    <string name="editor_auto_search">Auto-buscar etiqueta</string>
+    <string name="editor_save">Guardar</string>
+    <string name="editor_rename_file">Renombrar archivo</string>
+    <string name="editor_cover_search">Buscar portada</string>
+    <string name="editor_cover_gallery">Galería</string>
+    <string name="editor_cover_remove">Quitar</string>
+    <string name="editor_lyrics_search">Buscar letra</string>
+    <string name="editor_save_lrc_sidecar">Guardar también archivo .lrc</string>
+
+    <!-- Field Labels -->
+    <string name="field_title">Título</string>
+    <string name="field_artist">Artista</string>
+    <string name="field_album">Álbum</string>
+    <string name="field_album_artist">Artista del álbum</string>
+    <string name="field_year">Año</string>
+    <string name="field_track">Pista</string>
+    <string name="field_disc">Disco</string>
+    <string name="field_genre">Género</string>
+    <string name="field_comment">Comentario</string>
+    <string name="field_lyrics">Letra / LRC</string>
+
+    <!-- Discover Screen -->
+    <string name="discover_title">Buscador Universal</string>
+    <string name="discover_subtitle">Encuentra portadas en alta resolución, letras sincronizadas y datos oficiales de cualquier canción.</string>
+    <string name="discover_search_hint">Ej. Daft Punk Instant Crush…</string>
+
+    <!-- Organize Screen -->
+    <string name="organize_title">Organizador</string>
+    <string name="organize_folders_header">Carpetas conectadas</string>
+    <string name="organize_albums_header">Álbumes detectados</string>
+    <string name="organize_artists_header">Artistas</string>
+    <string name="organize_health_title">Salud de tu biblioteca</string>
+    <string name="organize_remove_folder">Desconectar carpeta</string>
+
+    <!-- Feedback -->
+    <string name="msg_tags_saved">Metadatos guardados en el archivo</string>
+    <string name="msg_batch_complete">Auto-etiquetado completado</string>
+    <string name="msg_no_results">Sin coincidencias encontradas</string>
+    <string name="msg_copied_lyrics">Letra copiada al portapapeles</string>
+</resources>

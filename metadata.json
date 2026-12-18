@@ -1,0 +1,6 @@
+{
+  "name": "AutoTag",
+  "description": "Organizador de música local y editor automático de carátulas, letras y metadatos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
